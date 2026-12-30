@@ -17,7 +17,7 @@ End-to-end **Decision Support System (DSS)** analyzing **36,250 global AI job po
 4. **4. Veri Kalitesi:** Raw vs. clean comparison, `salary_disclosed` split, and 40 flagged outlier records.
 5. **5. Beceri ve Rol Analizi:** Top 20 skills by requirement tier, category penetration, and role–skill matrix.
 
-Full methodology and findings: [Küresel Yapay Zeka İş Piyasası Karar Destek Sistemi (PDF)](K%C3%BCresel%20Yapay%20Zeka%20%C4%B0%C5%9F%20Piyasas%C4%B1%20Karar%20Destek%20Sistemi.pdf)
+Full methodology and findings: [Küresel Yapay Zeka İş Piyasası Karar Destek Sistemi (PDF)](K%C3%BCresel%20Yapay%20Zeka%20%C4%B0%C5%9F%20Piyasas%C4%B1%20Karar%20Destek%20Sistemi%20Rapor.pdf)
 
 ## Data Model
 ![Data Model]
